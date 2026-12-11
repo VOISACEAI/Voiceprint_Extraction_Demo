@@ -1,5 +1,7 @@
 # Voisace AI Voiceprint Extraction Demo
 
+**Explore VOISACE:** [Try the free general acoustic audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) · [Request a voiceprint engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme)
+
 <!-- VAMP_REPOSITORY_COVER_START -->
 <p align="center">
   <img src="GitHub_Cover01.png" alt="Voisace AI Voiceprint Extraction Demo" width="680">
