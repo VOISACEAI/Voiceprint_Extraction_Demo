@@ -19,6 +19,12 @@ https://youtube.com/shorts/ouCN2n3dlX4
 
 ---
 
+## Evaluate speaker matching
+
+Use recordings from consenting speakers across separate sessions. Compare same-speaker and different-speaker trials at the same threshold, and report false accepts and false rejects separately. The general audio demo linked above processes sound and does not verify identity.
+
+For a device evaluation, include the target processor, microphone layout, sample rate and latency budget in your request.
+
 ## Overview
 
 Voiceprint extraction is the process of identifying and isolating the unique acoustic characteristics of a speaker from speech signals.
