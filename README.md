@@ -1,93 +1,32 @@
-# Voisace AI Voiceprint Extraction Demo
+# VOISACE Voiceprint Extraction | Evaluation Guide
 
-**Explore VOISACE:** [Try the free general acoustic audio processing demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) · [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) · [Request a voiceprint engineering evaluation or quote](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme)
+Explore how a voiceprint represents a speaker’s vocal characteristics. These demonstrations illustrate a speaker matching workflow. They provide no accuracy or latency guarantee for a particular device.
+
+[Watch the short demo](https://youtube.com/shorts/ouCN2n3dlX4) · [Multilingual example](https://github.com/VOISACEAI/Voiceprint_Extraction_Demo/blob/main/demos/VLIB-AA3EA49647-Voisace_Voiceprint_Extraction_Demo_-_Multilingual_Demo.md) · [Second example](https://github.com/VOISACEAI/Voiceprint_Extraction_Demo/blob/main/demos/VLIB-3A8F9B122A-Voisace_AI_Voiceprint_Extraction_Demo_02.md)
 
 <!-- VAMP_REPOSITORY_COVER_START -->
 <p align="center">
   <img src="GitHub_Cover01.png" alt="Voisace AI Voiceprint Extraction Demo" width="680">
 </p>
 <!-- VAMP_REPOSITORY_COVER_END -->
-AI Voiceprint Extraction Technology Demonstration by Voisace.
-
----
-
-## Demo Video
-
-Watch the demonstration on YouTube Shorts:
-
-https://youtube.com/shorts/ouCN2n3dlX4
-
----
 
 ## Evaluate speaker matching
 
-Use recordings from consenting speakers across separate sessions. Compare same-speaker and different-speaker trials at the same threshold, and report false accepts and false rejects separately. The general audio demo linked above processes sound and does not verify identity.
+Use recordings from consenting participants and keep enrollment and evaluation sessions separate. Choose a threshold on development data and keep it fixed during evaluation.
 
-For a device evaluation, include the target processor, microphone layout, sample rate and latency budget in your request.
+| Trial | What to record |
+| --- | --- |
+| Same speaker, different sessions | Count false rejections and divide by the number of same-speaker trials. |
+| Different speakers | Count false acceptances and divide by the number of different-speaker trials. |
+| Changed microphone or room | Repeat both tests and report trial counts and rates by condition. |
 
-## Overview
+## Plan a device evaluation
 
-Voiceprint extraction is the process of identifying and isolating the unique acoustic characteristics of a speaker from speech signals.
+[Request a voiceprint evaluation](https://www.voisace.com/contact?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme&requestType=general-inquiry&subject=Voiceprint%20extraction%20evaluation#eval-form). Describe the application, processor, microphone layout, sample rate, latency target and relative cost of each type of error. Keep recordings and biometric data out of public issues.
 
-By analyzing speaker-specific vocal features, the system generates a compact voiceprint representation that can be used for speaker recognition, speaker verification, voice authentication, and intelligent speech applications.
+The [general audio demo](https://www.voisace.com/audio-demo?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) processes sound and does not verify identity. [Explore embedded acoustic AI products](https://www.voisace.com/products?utm_source=github&utm_medium=referral&utm_campaign=acoustic_ai_demo&utm_content=voiceprint_extraction_readme) for device integration options.
 
----
-
-## Key Features
-
-- AI-powered Voiceprint Extraction
-- Speaker Identity Analysis
-- Speaker Recognition
-- Speaker Verification
-- Voice Biometrics
-- Real-Time Processing Capability
-- Robust Speaker Feature Representation
-
----
-
-## Applications
-
-- Speaker Recognition
-- Speaker Verification
-- Voice Authentication
-- Voice Biometrics
-- Smart Conference Systems
-- Contact Centers
-- Speech Analytics
-- Intelligent Audio Platforms
-- AI Assistants
-
----
-
-## Technology Highlights
-
-This demonstration showcases Voisace's advanced AI audio processing capabilities for extracting unique speaker identity information from speech signals.
-
-The extracted voiceprint can be utilized in various voice intelligence systems where reliable speaker identification and verification are required.
-
----
-
-## About Voisace
-
-Voisace develops advanced AI-powered audio technologies for conference systems, enterprise communication, speech enhancement, and intelligent audio processing.
-
-### Website
-
-https://www.voisace.com
-
-### GitHub
-
-https://github.com/VOISACEAI
-
-### LinkedIn
-
-https://www.linkedin.com/company/voisace
-
-### Contact
-
-sales@voisace.com
-
----
+[Website](https://www.voisace.com) · [GitHub](https://github.com/VOISACEAI) · [LinkedIn](https://www.linkedin.com/company/voisace) · [Email sales](mailto:sales@voisace.com)
 
 © Voisace. All Rights Reserved.
 
